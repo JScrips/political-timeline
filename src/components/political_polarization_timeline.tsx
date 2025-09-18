@@ -52,6 +52,30 @@ const PoliticalPolarizationTimeline = () => {
           type: 'constitutional'
         },
         {
+          id: 'anti_masonic_party',
+          year: '1826-1838',
+          title: 'Anti-Masonic Party - First Conspiracy Theory Party',
+          description: 'First third party built on conspiracy theories about Freemason secret society controlling government',
+          impact: 'Established template for anti-elite conspiracy politics and paranoid political movements',
+          type: 'movement'
+        },
+        {
+          id: 'nat_turner_rebellion',
+          year: '1831',
+          title: 'Nat Turner\'s Rebellion - Southern Racial Panic',
+          description: 'Slave uprising kills 60 whites, triggers massive retaliation and restrictive slave codes',
+          impact: 'Hardened Southern pro-slavery positions and created permanent fear of racial violence',
+          type: 'racial_conflict'
+        },
+        {
+          id: 'bank_war',
+          year: '1832-1836',
+          title: 'Bank War - Jackson vs. Financial Elite',
+          description: 'Andrew Jackson destroys National Bank, frames as "common man" vs. financial aristocracy',
+          impact: 'Created lasting populist vs. elite divide and suspicion of centralized financial power',
+          type: 'policy'
+        },
+        {
           id: 'nullification_crisis',
           year: '1832-1833',
           title: 'Nullification Crisis - States vs Federal Authority',
@@ -137,6 +161,51 @@ const PoliticalPolarizationTimeline = () => {
       bgColor: 'bg-yellow-50',
       borderColor: 'border-yellow-200',
       events: [
+      // Additional events to add to existing eras
+
+// ADD TO 'early_polarization' era (1820-1860):
+{
+  id: 'anti_masonic_party',
+  year: '1826-1838',
+  title: 'Anti-Masonic Party - First Conspiracy Theory Party',
+  description: 'First third party built on conspiracy theories about Freemason secret society controlling government',
+  impact: 'Established template for anti-elite conspiracy politics and paranoid political movements',
+  type: 'movement'
+},
+{
+  id: 'bank_war',
+  year: '1832-1836',
+  title: 'Bank War - Jackson vs. Financial Elite',
+  description: 'Andrew Jackson destroys National Bank, frames as "common man" vs. financial aristocracy',
+  impact: 'Created lasting populist vs. elite divide and suspicion of centralized financial power',
+  type: 'policy'
+},
+{
+  id: 'nat_turner_rebellion',
+  year: '1831',
+  title: 'Nat Turner\'s Rebellion - Southern Racial Panic',
+  description: 'Slave uprising kills 60 whites, triggers massive retaliation and restrictive slave codes',
+  impact: 'Hardened Southern pro-slavery positions and created permanent fear of racial violence',
+  type: 'racial_conflict'
+},
+
+// ADD TO 'populist_origins' era (1890s-1920s):
+{
+  id: 'chinese_exclusion_act',
+  year: '1882',
+  title: 'Chinese Exclusion Act - First Racial Immigration Ban',
+  description: 'First major race-based immigration restriction targets Chinese workers',
+  impact: 'Established precedent for racial nativism and exclusionary immigration policy',
+  type: 'policy'
+},
+{
+  id: 'haymarket_affair',
+  year: '1886',
+  title: 'Haymarket Affair - Labor Violence Backlash',
+  description: 'Bomb kills police at labor rally, triggers anti-anarchist hysteria and union crackdown',
+  impact: 'Created permanent "law and order" vs. worker rights divide in American politics',
+  type: 'conflict'
+        },
         {
           id: 'populist_movement',
           year: '1892-1896',
@@ -145,6 +214,14 @@ const PoliticalPolarizationTimeline = () => {
           impact: 'Established template for anti-elite populism and rural-urban political divide',
           type: 'movement'
         },
+{
+  id: 'plessy_ferguson',
+  year: '1896',
+  title: 'Plessy v. Ferguson - Legal Segregation',
+  description: 'Supreme Court upholds "separate but equal" doctrine, legalizes Jim Crow segregation',
+  impact: 'Institutionalized racial hierarchy and created legal framework for systematic discrimination',
+  type: 'constitutional'
+        },
         {
           id: 'spanish_american_war',
           year: '1898',
@@ -152,7 +229,15 @@ const PoliticalPolarizationTimeline = () => {
           description: 'First major debate over American imperialism creates isolationist vs interventionist divide',
           impact: 'Established permanent foreign policy divide between isolationists and interventionists',
           type: 'foreign_policy'
-        }
+        },
+{
+  id: 'sacco_vanzetti',
+  year: '1920-1927',
+  title: 'Sacco and Vanzetti Case - Anti-Immigrant Hysteria',
+  description: 'Italian anarchists executed for murder on questionable evidence, becomes international cause',
+  impact: 'Crystallized nativist vs. civil liberties divide; made immigration status marker of political loyalty',
+  type: 'scandal'
+}
       ]
     },
     {
@@ -194,6 +279,30 @@ const PoliticalPolarizationTimeline = () => {
           title: 'First Red Scare - Anti-Socialist Hysteria',
           description: 'Palmer Raids target suspected communists and anarchists, mass deportations of immigrants',
           impact: 'Established pattern of using fear of internal enemies for political gain; normalized political persecution',
+          type: 'scandal'
+        },
+        {
+          id: 'executive_order_9066',
+          year: '1942',
+          title: 'Japanese American Internment - Racial Targeting',
+          description: 'FDR orders mass incarceration of Japanese Americans without trial during WWII',
+          impact: 'Normalized racial targeting during national crises; established precedent for emergency powers abuse',
+          type: 'constitutional'
+        },
+        {
+          id: 'taft_hartley',
+          year: '1947',
+          title: 'Taft-Hartley Act - Anti-Union Legislation',
+          description: 'Republican Congress restricts union power over Truman\'s veto, splits labor from business permanently',
+          impact: 'Created lasting business vs. labor divide; weakened union political power for decades',
+          type: 'policy'
+        },
+        {
+          id: 'alger_hiss',
+          year: '1948-1950',
+          title: 'Alger Hiss Case - Cold War Paranoia',
+          description: 'State Department official accused of spying for Soviets, conviction launches Nixon\'s career',
+          impact: 'Made anti-communism a partisan Republican issue; established "soft on communism" attack line',
           type: 'scandal'
         },
         {
@@ -240,6 +349,22 @@ const PoliticalPolarizationTimeline = () => {
           type: 'conflict'
         },
         {
+          id: 'little_rock_nine',
+          year: '1957',
+          title: 'Little Rock Nine - Federal vs. State Authority',
+          description: 'Eisenhower sends federal troops to enforce school integration against Arkansas governor',
+          impact: 'Crystallized federal vs. state authority divide; made civil rights enforcement federal issue',
+          type: 'conflict'
+        },
+        {
+          id: 'freedom_summer_murders',
+          year: '1964',
+          title: 'Freedom Summer Murders - Civil Rights Martyrdom',
+          description: 'KKK murders three civil rights workers in Mississippi, FBI investigation exposes conspiracy',
+          impact: 'Exposed depth of Southern violent resistance; galvanized Northern support for civil rights',
+          type: 'racial_conflict'
+        },
+        {
           id: 'civil_rights_act',
           year: '1964',
           title: 'Civil Rights Act - The Great Realignment',
@@ -254,6 +379,14 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Conservative takeover of Republican Party, "extremism in defense of liberty is no vice" speech',
           impact: 'Established ideological purity over moderation; created template for conservative movement politics',
           type: 'realignment'
+        },
+        {
+          id: 'watts_riots',
+          year: '1965',
+          title: 'Watts Riots - Urban Unrest Backlash',
+          description: 'Six days of rioting in Los Angeles leaves 34 dead, triggers white suburban fear',
+          impact: 'Created "law and order" backlash politics; made urban unrest symbol of liberal failure',
+          type: 'racial_conflict'
         },
         {
           id: 'busing_crisis',
@@ -329,6 +462,14 @@ const PoliticalPolarizationTimeline = () => {
       borderColor: 'border-orange-200',
       events: [
         {
+          id: 'moral_majority',
+          year: '1979-1989',
+          title: 'Moral Majority - Evangelical Political Mobilization',
+          description: 'Jerry Falwell organizes evangelical Christians as major political force supporting Reagan',
+          impact: 'Made evangelical Christianity central to Republican identity; established religion as partisan divide',
+          type: 'movement'
+        },
+        {
           id: 'cnn_launch',
           year: '1980',
           title: 'CNN Launch - 24-Hour News Cycle',
@@ -363,6 +504,14 @@ const PoliticalPolarizationTimeline = () => {
       bgColor: 'bg-pink-50',
       borderColor: 'border-pink-200',
       events: [
+        {
+          id: 'nra_transformation',
+          year: '1977-1990s',
+          title: 'NRA Political Transformation - From Sports to Politics',
+          description: 'National Rifle Association transforms from sportsmen group to powerful political lobby',
+          impact: 'Made gun rights central conservative identity marker; normalized absolute opposition to gun regulation',
+          type: 'movement'
+        },
         {
           id: 'limbaugh_rise',
           year: '1988-1995',
@@ -430,6 +579,65 @@ const PoliticalPolarizationTimeline = () => {
       ]
     },
     {
+      id: 'backlash_1990s',
+      era: 'Backlash Politics',
+      period: '1990s',
+      description: 'Anti-government movements, racial tensions, and early internet culture wars',
+      color: 'bg-slate-600',
+      bgColor: 'bg-slate-50',
+      borderColor: 'border-slate-200',
+      events: [
+        {
+          id: 'anita_hill_hearings',
+          year: '1991',
+          title: 'Anita Hill Hearings - Gender Politics Explosion',
+          description: 'Sexual harassment allegations against Clarence Thomas create partisan gender divide',
+          impact: 'Made gender politics central to Supreme Court confirmations; mobilized feminist political activism',
+          type: 'constitutional'
+        },
+        {
+          id: 'ruby_ridge',
+          year: '1992',
+          title: 'Ruby Ridge - Anti-Government Radicalization',
+          description: 'FBI standoff with white separatist family leaves wife and son dead, becomes militia rallying cry',
+          impact: 'Radicalized anti-government movements; created martyrdom narrative against federal law enforcement',
+          type: 'conflict'
+        },
+        {
+          id: 'waco_siege',
+          year: '1993',
+          title: 'Waco Siege - Government Overreach Symbol',
+          description: 'ATF and FBI siege of Branch Davidian compound ends in fire killing 76 people including children',
+          impact: 'Became symbol of government tyranny for militia movements; inspired domestic terrorism',
+          type: 'conflict'
+        },
+        {
+          id: 'oklahoma_city_bombing',
+          year: '1995',
+          title: 'Oklahoma City Bombing - Domestic Terrorism',
+          description: 'Timothy McVeigh kills 168 people including 19 children in federal building bombing',
+          impact: 'Linked anti-government rhetoric to mass violence; made domestic terrorism major security concern',
+          type: 'crisis'
+        },
+        {
+          id: 'defense_of_marriage_act',
+          year: '1996',
+          title: 'Defense of Marriage Act - Marriage Culture War',
+          description: 'Federal law defines marriage as between man and woman, preempts state same-sex marriage',
+          impact: 'Made same-sex marriage central wedge issue for two decades; mobilized religious conservative voters',
+          type: 'policy'
+        },
+        {
+          id: 'telecommunications_act',
+          year: '1996',
+          title: 'Telecommunications Act - Media Consolidation',
+          description: 'Deregulation allows massive media consolidation, reduces local news and diverse viewpoints',
+          impact: 'Concentrated media ownership; reduced diverse local perspectives in favor of national partisan narratives',
+          type: 'deregulation'
+        }
+      ]
+    },
+    {
       id: 'digital_acceleration',
       era: 'Digital & Economic Backlash',
       period: '2000s-2010s',
@@ -438,6 +646,14 @@ const PoliticalPolarizationTimeline = () => {
       bgColor: 'bg-green-50',
       borderColor: 'border-green-200',
       events: [
+        {
+          id: 'wage_stagnation',
+          year: '1970s-Present',
+          title: 'Wage Stagnation & Inequality Growth',
+          description: 'Real wages stagnate while productivity grows, wealth concentrates among top 1%',
+          impact: 'Created economic anxiety driving populist movements; made inequality major political divide',
+          type: 'policy'
+        },
         {
           id: 'bush_gore',
           year: '2000',
@@ -463,6 +679,14 @@ const PoliticalPolarizationTimeline = () => {
           type: 'constitutional'
         },
         {
+          id: 'blogger_rise',
+          year: '2002-2008',
+          title: 'Political Blogosphere - Partisan Online Communities',
+          description: 'Daily Kos, RedState, and other partisan blogs create first major online political echo chambers',
+          impact: 'Created partisan online activism infrastructure; bypassed mainstream media for political organizing',
+          type: 'media'
+        },
+        {
           id: 'iraq_war',
           year: '2003-2011',
           title: 'Iraq War - WMD Lies and Anti-War Movement',
@@ -477,6 +701,14 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Facebook, Twitter algorithms create personalized information bubbles and viral misinformation',
           impact: 'Accelerated political polarization through algorithmic echo chambers and tribal validation',
           type: 'technology'
+        },
+        {
+          id: 'obama_birther_conspiracy',
+          year: '2008-2017',
+          title: 'Obama Birther Conspiracy - Racist Delegitimization',
+          description: 'Racist conspiracy theory claims Obama not born in US, Trump becomes leading promoter',
+          impact: 'Normalized conspiracy theories in mainstream politics; prefigured Trump\'s rise and "Big Lie"',
+          type: 'conspiracy'
         },
         {
           id: 'financial_crisis',
@@ -525,6 +757,30 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Obama speech about infrastructure sparks business community backlash over government role',
           impact: 'Crystallized business vs government divide; became symbol of ideological differences on success',
           type: 'cultural'
+        },
+        {
+          id: 'trayvon_martin',
+          year: '2012',
+          title: 'Trayvon Martin Case - Stand Your Ground Divide',
+          description: 'Killing of unarmed Black teenager by neighborhood watch volunteer sparks national protests',
+          impact: 'Made racial profiling and self-defense laws partisan issues; preview of later police brutality debates',
+          type: 'racial_conflict'
+        },
+        {
+          id: 'sandy_hook_shooting',
+          year: '2012',
+          title: 'Sandy Hook Shooting - Gun Control & Conspiracy',
+          description: '20 children killed in elementary school massacre, conspiracy theorists claim it was staged',
+          impact: 'Made gun control impossible despite child victims; normalized harassment of mass shooting victims',
+          type: 'crisis'
+        },
+        {
+          id: 'snowden_revelations',
+          year: '2013',
+          title: 'Edward Snowden NSA Revelations - Surveillance State Exposed',
+          description: 'NSA contractor reveals massive domestic surveillance programs, flees to Russia',
+          impact: 'Divided civil libertarians from authoritarians; made surveillance vs. security permanent partisan issue',
+          type: 'scandal'
         },
       ]
     },
@@ -621,6 +877,22 @@ const PoliticalPolarizationTimeline = () => {
           type: 'cultural'
         },
         {
+          id: 'unite_the_right',
+          year: '2017',
+          title: 'Unite the Right Rally - White Supremacist Mainstreaming',
+          description: 'Neo-Nazis and white supremacists march in Charlottesville, kill counter-protester',
+          impact: 'Brought white supremacist ideology into mainstream Republican politics',
+          type: 'racial_conflict'
+        },
+        {
+          id: 'family_separation',
+          year: '2018',
+          title: 'Family Separation Policy - Immigration Cruelty',
+          description: 'Trump administration separates migrant children from parents as deterrent policy',
+          impact: 'Made immigration enforcement a humanitarian crisis issue; normalized cruelty as policy',
+          type: 'policy'
+        },
+        {
           id: 'kavanaugh_hearings',
           year: '2018',
           title: 'Kavanaugh Hearings - #MeToo Meets Supreme Court',
@@ -628,6 +900,31 @@ const PoliticalPolarizationTimeline = () => {
           impact: 'Made Supreme Court confirmations explicitly partisan; crystallized gender politics divide',
           type: 'constitutional'
         },
+{
+  id: 'epstein_arrest_2019',
+  year: '2019',
+  title: 'Jeffrey Epstein Arrest - Elite Sex Trafficking Ring',
+  description: 'Billionaire financier arrested for sex trafficking minors, client list includes politicians and celebrities',
+  impact: 'Created bipartisan distrust of elite networks; suggested corruption reaches highest levels of power',
+  type: 'scandal'
+        },
+        {
+          id: 'epstein_scandal',
+          year: '2019',
+          title: 'Jeffrey Epstein Death & Elite Conspiracy Theories',
+          description: 'Financier with connections to Trump, Clinton, Prince Andrew dies in federal custody awaiting sex trafficking trial',
+          impact: 'Fueled conspiracy theories about elite corruption and cover-ups; "Epstein didn\'t kill himself" became bipartisan rallying cry against establishment',
+          type: 'scandal'
+        },
+
+{
+  id: 'epstein_death',
+  year: '2019',
+  title: 'Epstein Death in Custody - "Suicide" Conspiracy',
+  description: 'Epstein found dead in federal jail under suspicious circumstances before trial, guards asleep, cameras malfunctioned',
+  impact: 'Generated rare bipartisan conspiracy theory; reinforced belief that elites escape justice through cover-ups',
+  type: 'conspiracy'
+},
         {
           id: 'covid_polarization',
           year: '2020-2022',
@@ -653,12 +950,44 @@ const PoliticalPolarizationTimeline = () => {
           type: 'crisis'
         },
         {
+          id: 'george_floyd_protests',
+          year: '2020',
+          title: 'George Floyd Murder & Nationwide Protests',
+          description: 'Police murder of George Floyd triggers largest civil rights protests in US history',
+          impact: 'Made police reform central political issue; created massive "law and order" backlash',
+          type: 'racial_conflict'
+        },
+        {
+          id: 'stop_the_steal',
+          year: '2020-2021',
+          title: 'Stop the Steal Movement - Election Denial',
+          description: 'Broader movement claiming election fraud before and after 2020 election',
+          impact: 'Undermined faith in democratic institutions; made election denial mainstream Republican position',
+          type: 'crisis'
+        },
+        {
           id: 'book_banning_movement',
           year: '2021-2025',
           title: 'Book Banning Movement - Library Wars',
           description: 'Coordinated campaigns to remove books from schools and libraries, targeting LGBTQ+ and racial content',
           impact: 'Made local libraries and school boards partisan battlegrounds; established censorship as mainstream conservative position',
           type: 'cultural'
+        },
+        {
+          id: 'ghislaine_maxwell_trial',
+          year: '2021',
+          title: 'Ghislaine Maxwell Trial - Elite Network Exposed',
+          description: 'Epstein associate convicted of sex trafficking, but client list largely remains sealed',
+          impact: 'Maintained suspicion of elite protection networks; fueled ongoing conspiracy theories about hidden corruption',
+          type: 'scandal'
+        },
+        {
+          id: 'dobbs_decision',
+          year: '2022',
+          title: 'Dobbs v. Jackson - Roe Overturned',
+          description: 'Supreme Court overturns Roe v. Wade, eliminates constitutional right to abortion',
+          impact: 'Reignited abortion as central political issue; mobilized both pro-choice and pro-life movements',
+          type: 'constitutional'
         },
         {
           id: 'current_extremes',
