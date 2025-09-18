@@ -52,6 +52,38 @@ const PoliticalPolarizationTimeline = () => {
           type: 'constitutional'
         },
         {
+          id: 'nullification_crisis',
+          year: '1832-1833',
+          title: 'Nullification Crisis - States vs Federal Authority',
+          description: 'South Carolina attempts to nullify federal tariffs, threatens secession over federal power',
+          impact: 'Established precedent for states defying federal authority; preview of secession crisis',
+          type: 'constitutional'
+        },
+        {
+          id: 'mexican_war',
+          year: '1846-1848',
+          title: 'Mexican-American War & Wilmot Proviso',
+          description: 'Territorial expansion reignites slavery debates, Wilmot Proviso attempts to ban slavery in new territories',
+          impact: 'Created new sectional crisis over slavery expansion; strengthened Free Soil movement',
+          type: 'conflict'
+        },
+        {
+          id: 'fugitive_slave_act',
+          year: '1850',
+          title: 'Fugitive Slave Act - Forced Northern Compliance',
+          description: 'Federal law requires Northern states to return escaped slaves, deputizes citizens as slave catchers',
+          impact: 'Radicalized Northern abolitionists by forcing complicity in slavery; made slavery a national rather than regional issue',
+          type: 'constitutional'
+        },
+        {
+          id: 'know_nothing_party',
+          year: '1854-1856',
+          title: 'Know-Nothing Party - Anti-Immigrant Nativism',
+          description: 'Anti-Catholic, anti-immigrant political movement wins major elections across the country',
+          impact: 'Established nativism and religious prejudice as major polarizing forces in American politics',
+          type: 'movement'
+        },
+        {
           id: 'bleeding_kansas',
           year: '1854-1859',
           title: 'Bleeding Kansas - First Armed Political Conflict',
@@ -97,6 +129,33 @@ const PoliticalPolarizationTimeline = () => {
       ]
     },
     {
+      id: 'populist_origins',
+      era: 'Populist Origins',
+      period: '1890s-1920s',
+      description: 'Economic anxiety, immigration fears, and anti-establishment politics emerge',
+      color: 'bg-yellow-600',
+      bgColor: 'bg-yellow-50',
+      borderColor: 'border-yellow-200',
+      events: [
+        {
+          id: 'populist_movement',
+          year: '1892-1896',
+          title: 'Populist Party - Rural vs Urban Divide',
+          description: 'Farmers\' movement creates anti-establishment politics, rural vs urban cultural divide',
+          impact: 'Established template for anti-elite populism and rural-urban political divide',
+          type: 'movement'
+        },
+        {
+          id: 'spanish_american_war',
+          year: '1898',
+          title: 'Spanish-American War - Imperial Debate',
+          description: 'First major debate over American imperialism creates isolationist vs interventionist divide',
+          impact: 'Established permanent foreign policy divide between isolationists and interventionists',
+          type: 'foreign_policy'
+        }
+      ]
+    },
+    {
       id: 'foundation',
       era: 'Foundation Era',
       period: '1900-1950s',
@@ -105,6 +164,46 @@ const PoliticalPolarizationTimeline = () => {
       bgColor: 'bg-blue-50',
       borderColor: 'border-blue-200',
       events: [
+        {
+          id: 'wwi_sedition_act',
+          year: '1917-1918',
+          title: 'WWI Sedition Act - Wartime Suppression',
+          description: 'Federal laws criminalize criticism of government during wartime, mass arrests of dissenters',
+          impact: 'Established precedent for suppressing dissent during national crises; normalized political persecution',
+          type: 'constitutional'
+        },
+        {
+          id: 'scopes_trial',
+          year: '1925',
+          title: 'Scopes Trial - Science vs. Religion',
+          description: 'Tennessee teacher prosecuted for teaching evolution, creates national debate over science in schools',
+          impact: 'Established urban-rural, science-religion divide that prefigures modern culture wars',
+          type: 'cultural'
+        },
+        {
+          id: 'father_coughlin',
+          year: '1930-1940',
+          title: 'Father Coughlin\'s Radio Demagogue',
+          description: 'Catholic priest reaches 30 million listeners with anti-Semitic, populist radio broadcasts',
+          impact: 'Pioneered mass media manipulation and conspiracy theories; template for modern media demagogues',
+          type: 'media'
+        },
+        {
+          id: 'red_scare_1919',
+          year: '1919-1920',
+          title: 'First Red Scare - Anti-Socialist Hysteria',
+          description: 'Palmer Raids target suspected communists and anarchists, mass deportations of immigrants',
+          impact: 'Established pattern of using fear of internal enemies for political gain; normalized political persecution',
+          type: 'scandal'
+        },
+        {
+          id: 'dixiecrats',
+          year: '1948',
+          title: 'Dixiecrat Revolt - States\' Rights Party',
+          description: 'Strom Thurmond leads Southern Democrats out of party over Truman\'s civil rights platform',
+          impact: 'First major crack in Democratic solid South; preview of Southern realignment',
+          type: 'realignment'
+        },
         {
           id: 'new_deal',
           year: '1933-1938',
@@ -147,7 +246,23 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Black voters complete shift to Democratic Party, white Southern voters begin Republican migration',
           impact: 'Fundamentally restructured American political coalitions',
           type: 'realignment'
-        }
+        },
+        {
+          id: 'goldwater_campaign',
+          year: '1964',
+          title: 'Goldwater Campaign - Conservative Capture',
+          description: 'Conservative takeover of Republican Party, "extremism in defense of liberty is no vice" speech',
+          impact: 'Established ideological purity over moderation; created template for conservative movement politics',
+          type: 'realignment'
+        },
+        {
+          id: 'busing_crisis',
+          year: '1974-1976',
+          title: 'Boston Busing Crisis - Northern Liberal Hypocrisy',
+          description: 'Violent resistance to school integration in liberal Boston exposes Northern racism',
+          impact: 'Revealed that racial polarization was national, not just Southern; undermined liberal moral authority',
+          type: 'racial_conflict'
+        },
       ]
     },
     {
@@ -214,6 +329,14 @@ const PoliticalPolarizationTimeline = () => {
       borderColor: 'border-orange-200',
       events: [
         {
+          id: 'cnn_launch',
+          year: '1980',
+          title: 'CNN Launch - 24-Hour News Cycle',
+          description: 'First 24-hour cable news network creates constant political coverage and crisis mentality',
+          impact: 'Accelerated political news cycle; created demand for constant political content and conflict',
+          type: 'media'
+        },
+        {
           id: 'reagan',
           year: '1980-1988',
           title: 'Reagan Revolution',
@@ -241,12 +364,12 @@ const PoliticalPolarizationTimeline = () => {
       borderColor: 'border-pink-200',
       events: [
         {
-          id: 'rodney_king',
-          year: '1991-1992',
-          title: 'Rodney King Beating and LA Riots',
-          description: 'First viral police brutality video, all-white jury acquits officers, triggers massive riots',
-          impact: 'Exposed fundamental divide on police brutality and racial justice that persists today',
-          type: 'racial_conflict'
+          id: 'limbaugh_rise',
+          year: '1988-1995',
+          title: 'Rush Limbaugh\'s Talk Radio Revolution',
+          description: 'Conservative talk radio pioneer reaches 20 million listeners, creates template for partisan media',
+          impact: 'Pioneered partisan talk radio format; created first mass conservative media echo chamber',
+          type: 'media'
         },
         {
           id: 'gingrich_warfare',
@@ -255,6 +378,46 @@ const PoliticalPolarizationTimeline = () => {
           description: 'C-SPAN weaponization and inflammatory political language',
           impact: 'Institutionalized aggressive partisan tactics in Congress',
           type: 'innovation'
+        },
+        {
+          id: 'rodney_king',
+          year: '1991-1992',
+          title: 'Rodney King Beating and LA Riots',
+          description: 'First viral police brutality video, all-white jury acquits officers, triggers massive riots',
+          impact: 'Exposed fundamental divide on police brutality and racial justice that persists today',
+          type: 'racial_conflict'
+        },
+        {
+          id: 'nafta',
+          year: '1994',
+          title: 'NAFTA - Globalization Backlash Begins',
+          description: 'North American Free Trade Agreement creates bipartisan divide on trade and globalization',
+          impact: 'Made trade policy a cultural identity issue; created anti-globalization populist movements',
+          type: 'policy'
+        },
+        {
+          id: 'prop_187',
+          year: '1994',
+          title: 'California Proposition 187 - Anti-Immigration Backlash',
+          description: 'California voters approve measure to deny services to undocumented immigrants',
+          impact: 'Made immigration a wedge issue; drove Latino voters to Democratic Party permanently',
+          type: 'policy'
+        },
+        {
+          id: 'drudge_report',
+          year: '1995',
+          title: 'Drudge Report - First Political Blog',
+          description: 'Matt Drudge breaks Clinton scandals online, creates first major political news aggregation site',
+          impact: 'Pioneered citizen journalism and conspiracy-driven news; bypassed mainstream media gatekeepers',
+          type: 'media'
+        },
+        {
+          id: 'fox_news',
+          year: '1996',
+          title: 'Fox News Launch - Cable News Polarization',
+          description: 'Roger Ailes creates first major partisan cable news network with "Fair and Balanced" branding',
+          impact: 'Established cable news as partisan tool; created competing information ecosystems',
+          type: 'media'
         },
         {
           id: 'clinton_impeachment',
@@ -284,6 +447,38 @@ const PoliticalPolarizationTimeline = () => {
           type: 'constitutional'
         },
         {
+          id: 'september_11',
+          year: '2001',
+          title: '9/11 Attacks - Security vs. Liberty Divide',
+          description: 'Terrorist attacks kill 3,000 Americans, trigger "War on Terror" and massive expansion of government surveillance',
+          impact: 'Created permanent divide over civil liberties vs. security; established "you\'re either with us or against us" political mentality',
+          type: 'crisis'
+        },
+        {
+          id: 'patriot_act',
+          year: '2001',
+          title: 'USA PATRIOT Act - Surveillance State',
+          description: 'Sweeping expansion of government surveillance powers passed with minimal debate in terror aftermath',
+          impact: 'Normalized mass surveillance and erosion of civil liberties; created lasting divide over government power',
+          type: 'constitutional'
+        },
+        {
+          id: 'iraq_war',
+          year: '2003-2011',
+          title: 'Iraq War - WMD Lies and Anti-War Movement',
+          description: 'Bush administration invades Iraq based on false WMD claims, creates massive anti-war protests',
+          impact: 'Destroyed faith in government intelligence; created permanent foreign policy hawk vs. dove divide',
+          type: 'foreign_policy'
+        },
+        {
+          id: 'social_media_rise',
+          year: '2004-2012',
+          title: 'Social Media Echo Chambers',
+          description: 'Facebook, Twitter algorithms create personalized information bubbles and viral misinformation',
+          impact: 'Accelerated political polarization through algorithmic echo chambers and tribal validation',
+          type: 'technology'
+        },
+        {
           id: 'financial_crisis',
           year: '2008',
           title: '2008 Financial Crisis and Bailouts',
@@ -298,7 +493,39 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Grassroots conservative revolt against Obama policies, especially healthcare reform',
           impact: 'Pulled Republican Party further right; established anti-establishment precedent for Trump',
           type: 'movement'
-        }
+        },
+        {
+          id: 'citizens_united',
+          year: '2010',
+          title: 'Citizens United - Money as Speech',
+          description: 'Supreme Court allows unlimited corporate political spending as free speech',
+          impact: 'Created "system is rigged" narrative; accelerated perception of corruption in politics',
+          type: 'constitutional'
+        },
+        {
+          id: 'arizona_sb_1070',
+          year: '2010',
+          title: 'Arizona SB 1070 - "Papers Please" Law',
+          description: 'Arizona passes strictest immigration law requiring police to check immigration status',
+          impact: 'Made immigration enforcement a culture war issue; established state vs federal immigration conflicts',
+          type: 'policy'
+        },
+        {
+          id: 'occupy_wall_street',
+          year: '2011',
+          title: 'Occupy Wall Street - Left-Wing Populism',
+          description: 'Anti-inequality protests spread nationwide, "We are the 99%" vs "1%" narrative',
+          impact: 'Created left-wing populist movement; established wealth inequality as major political issue',
+          type: 'movement'
+        },
+        {
+          id: 'obama_you_didnt_build_that',
+          year: '2012',
+          title: 'Obama "You Didn\'t Build That" Controversy',
+          description: 'Obama speech about infrastructure sparks business community backlash over government role',
+          impact: 'Crystallized business vs government divide; became symbol of ideological differences on success',
+          type: 'cultural'
+        },
       ]
     },
     {
@@ -338,6 +565,70 @@ const PoliticalPolarizationTimeline = () => {
       borderColor: 'border-indigo-200',
       events: [
         {
+          id: 'red_pill_movement',
+          year: '2012-2016',
+          title: 'Red Pill Movement - Anti-Feminist Radicalization',
+          description: 'Online communities promote misogynistic ideology through "pickup artist" culture and men\'s rights activism',
+          impact: 'Created pipeline from gender grievances to political extremism; established online radicalization tactics later used by alt-right',
+          type: 'cultural'
+        },
+        {
+          id: 'gamergate',
+          year: '2014',
+          title: 'Gamergate - Online Harassment Campaign',
+          description: 'Coordinated harassment of women in gaming becomes testing ground for alt-right tactics',
+          impact: 'Pioneered online mob tactics and harassment strategies later used in political campaigns',
+          type: 'cultural'
+        },
+        {
+          id: 'ferguson_blm',
+          year: '2014-2016',
+          title: 'Ferguson & Black Lives Matter Movement',
+          description: 'Michael Brown shooting triggers sustained movement against police brutality',
+          impact: 'Made police reform a sustained partisan issue; crystallized racial justice divide',
+          type: 'racial_conflict'
+        },
+        {
+          id: 'russian_interference',
+          year: '2016',
+          title: '2016 Russian Election Interference',
+          description: 'Foreign election meddling confirmed by intelligence agencies, creates "fake news" narrative',
+          impact: 'Undermined faith in election integrity; created competing narratives about foreign influence',
+          type: 'crisis'
+        },
+        {
+          id: 'pizzagate',
+          year: '2016',
+          title: 'Pizzagate - First QAnon-Style Conspiracy',
+          description: 'False conspiracy theory about Clinton child trafficking ring leads to armed attack on pizza restaurant',
+          impact: 'Established template for viral conspiracy theories driving real-world violence',
+          type: 'conspiracy'
+        },
+        {
+          id: 'manosphere_rise',
+          year: '2016-2020',
+          title: 'Manosphere - Male Grievance Politics',
+          description: 'Broader coalition of men\'s rights activists, incels, MGTOW, and pickup artists creates unified anti-feminist political movement',
+          impact: 'Merged male sexual frustration with political extremism; became recruiting ground for far-right movements and mass violence',
+          type: 'cultural'
+        },
+        {
+          id: 'metoo_movement',
+          year: '2017-2018',
+          title: '#MeToo Movement - Gender Politics Divide',
+          description: 'Sexual assault allegations against powerful men become partisan political issue',
+          impact: 'Made gender politics and sexual assault a major partisan divide',
+          type: 'cultural'
+        },
+        {
+          id: 'kavanaugh_hearings',
+          year: '2018',
+          title: 'Kavanaugh Hearings - #MeToo Meets Supreme Court',
+          description: 'Sexual assault allegations against Supreme Court nominee create partisan battle over believability',
+          impact: 'Made Supreme Court confirmations explicitly partisan; crystallized gender politics divide',
+          type: 'constitutional'
+        },
+        {
           id: 'covid_polarization',
           year: '2020-2022',
           title: 'COVID-19 Mask & Vaccine Wars',
@@ -351,6 +642,22 @@ const PoliticalPolarizationTimeline = () => {
           title: 'Critical Race Theory Panic',
           description: 'Conservatives mobilize against teaching about racism in schools',
           impact: 'Made local school boards partisan battlegrounds; created template for manufactured culture war issues',
+          type: 'cultural'
+        },
+        {
+          id: 'big_lie_2020',
+          year: '2020-2021',
+          title: 'The "Big Lie" - Election Fraud Claims',
+          description: 'Trump falsely claims 2020 election was stolen, 147 Republicans vote to overturn results',
+          impact: 'Undermined faith in election integrity; established precedent for rejecting election results',
+          type: 'crisis'
+        },
+        {
+          id: 'book_banning_movement',
+          year: '2021-2025',
+          title: 'Book Banning Movement - Library Wars',
+          description: 'Coordinated campaigns to remove books from schools and libraries, targeting LGBTQ+ and racial content',
+          impact: 'Made local libraries and school boards partisan battlegrounds; established censorship as mainstream conservative position',
           type: 'cultural'
         },
         {
