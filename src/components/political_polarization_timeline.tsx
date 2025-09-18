@@ -84,12 +84,36 @@ const PoliticalPolarizationTimeline = () => {
           type: 'constitutional'
         },
         {
+          id: 'panic_1837',
+          year: '1837',
+          title: 'Panic of 1837 - Economic Class Warfare',
+          description: 'Economic depression following Jackson\'s bank war intensifies class divisions and anti-financial elite sentiment',
+          impact: 'Established economic anxiety as driver of anti-establishment politics; created lasting suspicion of financial institutions',
+          type: 'crisis'
+        },
+        {
           id: 'mexican_war',
           year: '1846-1848',
           title: 'Mexican-American War & Wilmot Proviso',
           description: 'Territorial expansion reignites slavery debates, Wilmot Proviso attempts to ban slavery in new territories',
           impact: 'Created new sectional crisis over slavery expansion; strengthened Free Soil movement',
           type: 'conflict'
+        },
+        {
+          id: 'mexican_cession_debates',
+          year: '1848-1850',
+          title: 'Mexican Cession Debates - Sectional Balance Crisis',
+          description: 'Debates over slavery in territories acquired from Mexico disrupt Missouri Compromise sectional balance',
+          impact: 'Made sectional balance impossible to maintain; accelerated march toward civil war',
+          type: 'constitutional'
+        },
+        {
+          id: 'compromise_1850',
+          year: '1850',
+          title: 'Compromise of 1850 - Temporary Truce',
+          description: 'Complex compromise admits California as free state, strengthens Fugitive Slave Act, popular sovereignty in territories',
+          impact: 'Temporarily delayed crisis but satisfied neither side; made slavery a national issue through Fugitive Slave Act',
+          type: 'constitutional'
         },
         {
           id: 'fugitive_slave_act',
@@ -258,6 +282,22 @@ const PoliticalPolarizationTimeline = () => {
           type: 'constitutional'
         },
         {
+          id: 'palmer_raids',
+          year: '1919-1920',
+          title: 'Palmer Raids - Political Persecution Precedent',
+          description: 'Attorney General raids homes of suspected radicals, deports thousands without due process',
+          impact: 'Established precedent for political persecution during crises; normalized violation of civil liberties for security',
+          type: 'constitutional'
+        },
+        {
+          id: 'red_scare_1919',
+          year: '1919-1920',
+          title: 'First Red Scare - Anti-Socialist Hysteria',
+          description: 'Palmer Raids target suspected communists and anarchists, mass deportations of immigrants',
+          impact: 'Established pattern of using fear of internal enemies for political gain; normalized political persecution',
+          type: 'scandal'
+        },
+        {
           id: 'scopes_trial',
           year: '1925',
           title: 'Scopes Trial - Science vs. Religion',
@@ -274,12 +314,20 @@ const PoliticalPolarizationTimeline = () => {
           type: 'media'
         },
         {
-          id: 'red_scare_1919',
-          year: '1919-1920',
-          title: 'First Red Scare - Anti-Socialist Hysteria',
-          description: 'Palmer Raids target suspected communists and anarchists, mass deportations of immigrants',
-          impact: 'Established pattern of using fear of internal enemies for political gain; normalized political persecution',
-          type: 'scandal'
+          id: 'bonus_army',
+          year: '1932',
+          title: 'Bonus Army Massacre - Government vs Veterans',
+          description: 'Federal troops attack WWI veterans protesting for early bonus payments, killing several',
+          impact: 'Deepened Depression-era distrust of government; showed federal willingness to use force against citizens',
+          type: 'conflict'
+        },
+        {
+          id: 'court_packing_plan',
+          year: '1937',
+          title: 'Court-Packing Plan - Constitutional Crisis',
+          description: 'FDR attempts to expand Supreme Court to overcome conservative opposition to New Deal',
+          impact: 'Created lasting tension over judicial independence; established precedent for institutional manipulation',
+          type: 'constitutional'
         },
         {
           id: 'executive_order_9066',
@@ -349,12 +397,28 @@ const PoliticalPolarizationTimeline = () => {
           type: 'conflict'
         },
         {
+          id: 'southern_manifesto',
+          year: '1956',
+          title: 'Southern Manifesto - Institutional Resistance',
+          description: '101 congressmen formally oppose Brown v. Board, pledge to use "all lawful means" to reverse integration',
+          impact: 'Institutionalized resistance to civil rights within Congress; made opposition to integration official policy',
+          type: 'constitutional'
+        },
+        {
           id: 'little_rock_nine',
           year: '1957',
           title: 'Little Rock Nine - Federal vs. State Authority',
           description: 'Eisenhower sends federal troops to enforce school integration against Arkansas governor',
           impact: 'Crystallized federal vs. state authority divide; made civil rights enforcement federal issue',
           type: 'conflict'
+        },
+        {
+          id: 'birmingham_campaign',
+          year: '1963',
+          title: 'Birmingham Campaign - Televised Brutality',
+          description: 'Images of police attacking peaceful protesters including children galvanize national opinion',
+          impact: 'Made civil rights struggle visual and immediate; forced national confrontation with Southern violence',
+          type: 'racial_conflict'
         },
         {
           id: 'freedom_summer_murders',
@@ -449,6 +513,65 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Supreme Court establishes constitutional right to abortion',
           impact: 'Created permanent culture war issue; mobilized religious right as political force',
           type: 'constitutional'
+        }
+      ]
+    },
+    {
+      id: 'structural_changes',
+      era: 'Structural Polarization Forces',
+      period: '1970s-Present',
+      description: 'Long-term changes in media, economics, and geography that enabled polarization',
+      color: 'bg-teal-600',
+      bgColor: 'bg-teal-50',
+      borderColor: 'border-teal-200',
+      events: [
+        {
+          id: 'am_radio_deregulation',
+          year: '1981',
+          title: 'AM Radio Deregulation - Talk Radio Revolution',
+          description: 'FCC removes content restrictions on AM radio, enables partisan talk radio explosion',
+          impact: 'Created first mass partisan media format; established template for conservative media empire',
+          type: 'deregulation'
+        },
+        {
+          id: 'big_sort_acceleration',
+          year: '1976-2008',
+          title: 'The Big Sort - Geographic Political Segregation',
+          description: 'Americans increasingly move to politically homogeneous communities, reducing cross-party contact',
+          impact: 'Reduced cross-cutting political relationships; made representatives more ideologically extreme',
+          type: 'demographic'
+        },
+        {
+          id: 'union_decline',
+          year: '1970s-Present',
+          title: 'Union Decline - Mediating Institution Collapse',
+          description: 'Private sector union membership falls from 35% to 6%, reducing cross-class political dialogue',
+          impact: 'Eliminated major institution that bridged class and party lines; reduced working-class political power',
+          type: 'institutional'
+        },
+        {
+          id: 'cable_tv_expansion',
+          year: '1980s-1990s',
+          title: 'Cable TV Expansion - Media Fragmentation',
+          description: 'Cable television breaks three-network consensus, creates niche programming and targeted audiences',
+          impact: 'Ended shared national media experience; enabled ideological sorting of news consumption',
+          type: 'technology'
+        },
+        {
+          id: 'internet_echo_chambers',
+          year: '1990s-Present',
+          title: 'Internet Echo Chambers - Algorithmic Polarization',
+          description: 'Online algorithms create personalized information bubbles, reinforcing existing beliefs',
+          impact: 'Accelerated ideological sorting; made cross-cutting information exposure less likely',
+          type: 'technology'
+        },
+        {
+          id: 'primary_system_polarization',
+          year: '1970s-Present',
+          title: 'Primary System Polarization - Activist Control',
+          description: 'Primary elections dominated by ideological activists punish moderation, reward extremism',
+          impact: 'Systematically removed moderate politicians; made compromise politically dangerous',
+          type: 'electoral'
         }
       ]
     },
@@ -604,12 +727,28 @@ const PoliticalPolarizationTimeline = () => {
           type: 'conflict'
         },
         {
+          id: 'militia_movement_growth',
+          year: '1992-1995',
+          title: 'Militia Movement Growth - Armed Anti-Government Networks',
+          description: 'Ruby Ridge and Waco fuel growth of armed militia groups across rural America',
+          impact: 'Created organized anti-government networks; established armed resistance as legitimate political response',
+          type: 'movement'
+        },
+        {
           id: 'waco_siege',
           year: '1993',
           title: 'Waco Siege - Government Overreach Symbol',
           description: 'ATF and FBI siege of Branch Davidian compound ends in fire killing 76 people including children',
           impact: 'Became symbol of government tyranny for militia movements; inspired domestic terrorism',
           type: 'conflict'
+        },
+        {
+          id: 'crime_bill_1994',
+          year: '1994',
+          title: '1994 Crime Bill - Tough on Crime Consensus',
+          description: 'Bipartisan legislation creates mass incarceration through mandatory minimums and police expansion',
+          impact: 'Later became symbol of racial injustice; created lasting divide over criminal justice reform',
+          type: 'policy'
         },
         {
           id: 'oklahoma_city_bombing',
@@ -634,7 +773,15 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Deregulation allows massive media consolidation, reduces local news and diverse viewpoints',
           impact: 'Concentrated media ownership; reduced diverse local perspectives in favor of national partisan narratives',
           type: 'deregulation'
-        }
+        },
+        {
+          id: 'dotcom_crash',
+          year: '2000',
+          title: 'Dot-Com Bubble Burst - Tech Economy Collapse',
+          description: 'Technology stock crash wipes out $5 trillion in market value, creates economic anxiety',
+          impact: 'Created economic disruption that preceded political upheaval; undermined faith in new economy',
+          type: 'crisis'
+        },
       ]
     },
     {
@@ -703,6 +850,14 @@ const PoliticalPolarizationTimeline = () => {
           type: 'technology'
         },
         {
+          id: 'hurricane_katrina',
+          year: '2005',
+          title: 'Hurricane Katrina - Government Incompetence Exposed',
+          description: 'Federal response to New Orleans flooding exposes racial and class divisions, government incompetence',
+          impact: 'Revealed deep inequalities and government failure; undermined faith in federal disaster response',
+          type: 'crisis'
+        },
+        {
           id: 'obama_birther_conspiracy',
           year: '2008-2017',
           title: 'Obama Birther Conspiracy - Racist Delegitimization',
@@ -717,6 +872,14 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Wall Street collapse leads to taxpayer bailouts of banks while homeowners foreclosed',
           impact: 'Created Tea Party and Occupy movements; established "Main Street vs Wall Street" populist divide',
           type: 'crisis'
+        },
+        {
+          id: 'affordable_care_act',
+          year: '2009-2010',
+          title: 'Affordable Care Act Passage - Healthcare Divide',
+          description: 'Obama healthcare reform passes without Republican support, creates "death panels" conspiracy theories',
+          impact: 'Made healthcare a permanent partisan divide; established pattern of major legislation along party lines',
+          type: 'policy'
         },
         {
           id: 'tea_party',
@@ -988,6 +1151,22 @@ const PoliticalPolarizationTimeline = () => {
           description: 'Supreme Court overturns Roe v. Wade, eliminates constitutional right to abortion',
           impact: 'Reignited abortion as central political issue; mobilized both pro-choice and pro-life movements',
           type: 'constitutional'
+        },
+        {
+          id: 'dobbs_leak',
+          year: 'May 2022',
+          title: 'Dobbs Decision Leak - Supreme Court Breach',
+          description: 'Unprecedented leak of draft Supreme Court opinion overturning Roe creates institutional crisis',
+          impact: 'Undermined Supreme Court confidentiality; intensified institutional distrust and abortion polarization',
+          type: 'constitutional'
+        },
+        {
+          id: 'twitter_acquisition',
+          year: '2022',
+          title: 'Twitter/X Acquisition - Platform Disruption',
+          description: 'Elon Musk buys Twitter, changes content moderation policies, affects political discourse',
+          impact: 'Altered social media landscape; changed how political information spreads and debates occur',
+          type: 'media'
         },
         {
           id: 'current_extremes',
